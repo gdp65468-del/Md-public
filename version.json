@@ -1,7 +1,7 @@
 {
-  "version": "1.8.2",
-  "downloadUrl": "https://github.com/gdp65468-del/Md-public/releases/download/v1.8.2/MidiaDeck-Setup-win-x64-1.8.2.exe",
-  "publishedAt": "2026-11-10T14:01:39.7722467Z",
-  "notesUrl": "https://github.com/gdp65468-del/Md-public/releases/tag/v1.8.2",
-  "notesContent": "# MidiaDeck 1.8.2\n\n## Preview de louvor\n\n- A preview inicia silenciada e exige ativacao explicita do audio.\n- Saida e volume da preview sao independentes da projecao publica.\n- Alternancia entre projecao formatada e letra completa para consulta e copia.\n- Primeira frase preparada antes do inicio do audio para abrir mais rapido.\n\n## Biblia e operacao\n\n- Campos de cor mais compactos, com indicador visual fixo e suporte a transparencia.\n- Mensagem de orientacao ao usar Marcar como preparado na Previa Segura.\n\n## Estabilidade\n\n- Carregamento de fundos dimensionado a saida para reduzir espera e consumo.\n- Preservadas as previas de midia, MPV, Runlist, Safe Preview e projecao publica.\n"
+  "version": "1.8.3",
+  "downloadUrl": "https://github.com/gdp65468-del/Md-public/releases/download/v1.8.3/MidiaDeck-Setup-win-x64-1.8.3.exe",
+  "publishedAt": "2026-11-27T21:41:27Z",
+  "notesUrl": "https://github.com/gdp65468-del/Md-public/releases/tag/v1.8.3",
+  "notesContent": "# MidiaDeck 1.8.3\n\n- Desktop Windows 1.8.3.\n- MidiaDeck Controle Mobile para Android, APK assinado.\n- Distribuicao temporaria do APK para instalacao direta.\n"
 }

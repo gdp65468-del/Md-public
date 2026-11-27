@@ -677,6 +677,13 @@ code {
   gap: 0.8rem;
 }
 
+.mobile-download-card {
+  display: grid;
+  gap: 0.55rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid var(--border-soft);
+}
+
 .step-row {
   display: grid;
   grid-template-columns: 3rem 1fr;
