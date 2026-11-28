@@ -1,7 +1,7 @@
-{
-  "version": "1.8.3",
-  "downloadUrl": "https://github.com/gdp65468-del/Md-public/releases/download/v1.8.3/MidiaDeck-Setup-win-x64-1.8.3.exe",
-  "publishedAt": "2026-11-27T21:41:27Z",
-  "notesUrl": "https://github.com/gdp65468-del/Md-public/releases/tag/v1.8.3",
-  "notesContent": "# MidiaDeck 1.8.3\n\n- Desktop Windows 1.8.3.\n- MidiaDeck Controle Mobile para Android, APK assinado.\n- Distribuicao temporaria do APK para instalacao direta.\n"
+﻿{
+    "version":  "1.8.3",
+    "downloadUrl":  "https://github.com/gdp65468-del/Md-public/releases/download/v1.8.3/MidiaDeck-Setup-win-x64-1.8.3.exe",
+    "publishedAt":  "2026-11-28T03:12:49.0474021Z",
+    "notesUrl":  "https://github.com/gdp65468-del/Md-public/releases/tag/v1.8.3",
+    "notesContent":  "# MidiaDeck 1.8.3\n\n- Atualização do Desktop Windows para a versão 1.8.3.\n- Prévia e projeção do Lyrics Studio com composição visual compartilhada quando disponível.\n- Compatibilidade preservada para projetos antigos, Runlist, Bíblia e reprodução comum."
 }
