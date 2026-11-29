@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "1.8.3",
-    "downloadUrl":  "https://github.com/gdp65468-del/Md-public/releases/download/v1.8.3/MidiaDeck-Setup-win-x64-1.8.3.exe",
-    "publishedAt":  "2026-11-28T03:12:49.0474021Z",
-    "notesUrl":  "https://github.com/gdp65468-del/Md-public/releases/tag/v1.8.3",
-    "notesContent":  "# MidiaDeck 1.8.3\n\n- Atualização do Desktop Windows para a versão 1.8.3.\n- Prévia e projeção do Lyrics Studio com composição visual compartilhada quando disponível.\n- Compatibilidade preservada para projetos antigos, Runlist, Bíblia e reprodução comum."
+    "version":  "1.8.4",
+    "downloadUrl":  "https://github.com/gdp65468-del/Md-public/releases/download/v1.8.4/MidiaDeck-Setup-win-x64-1.8.4.exe",
+    "publishedAt":  "2026-11-29T16:38:38.9367717Z",
+    "notesUrl":  "https://github.com/gdp65468-del/Md-public/releases/tag/v1.8.4",
+    "notesContent":  "# MidiaDeck 1.8.4\n\n- Nova Fila de reproduÃ§Ã£o com itens vindos da MÃ­dia, Ãudio, Runlist e controle remoto.\n- OperaÃ§Ã£o manual e automÃ¡tica da fila com estados de pendente, concluÃ­do, interrompido e falha.\n- SeleÃ§Ã£o de destino para vÃ­deos e projetos `.mdsong`, com destino padrÃ£o e destino individual.\n- Ãudios identificados como â€œÃudio internoâ€, sem seleÃ§Ã£o de monitor.\n- Melhor suporte a arquivos `.mpeg` e `.mpg` que possuem somente Ã¡udio.\n- Melhorias na execuÃ§Ã£o de projetos `.mdsong` pela fila, Runlist e MÃ­dia.\n- Melhor identificaÃ§Ã£o e organizaÃ§Ã£o de anexos da Liturgia.\n- Ajustes na prÃ©via e projeÃ§Ã£o de projetos do Lyrics Studio, mantendo compatibilidade com projetos antigos.\n- CorreÃ§Ãµes no carregamento, ordenaÃ§Ã£o e persistÃªncia da fila.\n- Melhor tratamento de falhas na reproduÃ§Ã£o e na comunicaÃ§Ã£o remota.\n- CorreÃ§Ã£o do Ã­cone de navegaÃ§Ã£o/rolagem e dos textos dos ToolTips da barra da Runlist.\n- CorreÃ§Ãµes gerais de estabilidade.\n"
 }
