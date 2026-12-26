@@ -1,7 +1,7 @@
-﻿{
-    "version":  "1.8.4",
-    "downloadUrl":  "https://github.com/gdp65468-del/Md-public/releases/download/v1.8.4/MidiaDeck-Setup-win-x64-1.8.4.exe",
-    "publishedAt":  "2026-11-29T16:38:38.9367717Z",
-    "notesUrl":  "https://github.com/gdp65468-del/Md-public/releases/tag/v1.8.4",
-    "notesContent":  "# MidiaDeck 1.8.4\n\n- Nova Fila de reprodução com itens vindos da Mídia, Áudio, Runlist e controle remoto.\n- Operação manual e automática da fila com estados de pendente, concluído, interrompido e falha.\n- Seleção de destino para vídeos e projetos `.mdsong`, com destino padrão e destino individual.\n- Áudios identificados como \"Áudio interno\", sem seleção de monitor.\n- Melhor suporte a arquivos `.mpeg` e `.mpg` que possuem somente áudio.\n- Melhorias na execução de projetos `.mdsong` pela fila, Runlist e Mídia.\n- Melhor identificação e organização de anexos da Liturgia.\n- Ajustes na prévia e projeção de projetos do Lyrics Studio, mantendo compatibilidade com projetos antigos.\n- Correções no carregamento, ordenação e persistência da fila.\n- Melhor tratamento de falhas na reprodução e na comunicação remota.\n- Correção do ícone de navegação/rolagem e dos textos dos ToolTips da barra da Runlist.\n- Correções gerais de estabilidade.\n"
+{
+    "version":  "1.9.0",
+    "downloadUrl":  "https://github.com/gdp65468-del/Md-public/releases/download/v1.9.0/MidiaDeck-Setup-win-x64-1.9.0.exe",
+    "publishedAt":  "2026-12-26T02:30:00.2169637Z",
+    "notesUrl":  "https://github.com/gdp65468-del/Md-public/releases/tag/v1.9.0",
+    "notesContent":  "# MidiaDeck 1.9.0\n\n## Áudio\n\n- Crossfade configurável para transições entre faixas, com perfis de curva e duração ajustáveis.\n- Melhorias na seleção de categorias, nos cartões e na visualização em lista.\n- Controles de volume individual e configuração de faixas aprimorados.\n\n## Comunidade\n\n- Catálogo público com destaques e acesso à conta da Comunidade.\n- Reprodução pelos cartões e indicação de progresso durante downloads.\n- Melhorias no envio, na recuperação de sessão e na identificação de arquivos já baixados.\n\n## Correções\n\n- Ajustes de aparência nos temas claro e escuro e melhorias de acessibilidade visual.\n- Correções na navegação e nos controles de reprodução de áudio.\n"
 }
